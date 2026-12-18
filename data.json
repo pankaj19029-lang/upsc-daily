@@ -1,0 +1,86 @@
+{
+  "date": "Dec 18, 2026",
+  "examRadar": "All calm today — no official UPSC calendar, notification, or result updates in this brief. Focus on your targets.",
+  "cards": [
+    {
+      "headline": "India–EU Trade Pact Breakthrough",
+      "tag": "GS-2 IR • GS-3 Economy",
+      "gist": "India and the European Union reportedly signed a Free Trade Agreement (FTA) in Brussels covering ~99.5% of Indian exports by value (pending formal approval), alongside near-final interim trade talks with the US.",
+      "staticHook": "Stages of Economic Integration (PTA vs. FTA vs. Customs Union vs. Common Market) & Rules of Origin.",
+      "mainsGold": "Diversifying mega-trade pacts reduces over-reliance on single export markets and shields domestic supply chains from unilateral tariff shocks. (Verify final ratification status before quoting)."
+    },
+    {
+      "headline": "Delimitation & 50% Seat-Expansion Debate",
+      "tag": "GS-2 Polity & Federalism",
+      "gist": "Fresh debate around post-2026 delimitation centers on a reported 50% seat-expansion framework, seat-rounding formulas, and state-level ratification. The core tension is balancing population-based representation without penalizing states that stabilized population growth.",
+      "staticHook": "Article 82 (Delimitation), 84th Constitutional Amendment Act (2001), and Article 368(2) (State Ratification).",
+      "mainsGold": "Future delimitation must balance democratic equality ('one person, one vote') with cooperative federalism so demographic-performing states retain fair political voice."
+    },
+    {
+      "headline": "All India Judicial Service (AIJS) Back in Focus",
+      "tag": "GS-2 Judiciary",
+      "gist": "Mounting judicial vacancies have revived calls for a centralized All India Judicial Service to recruit district judges. The friction lies between standardizing merit nationwide versus preserving state-level recruitment, local language fluency, and High Court oversight.",
+      "staticHook": "Article 312 (All India Services & 42nd Amendment Act, 1976) vs. Articles 233–235 (Subordinate Judiciary & High Court control).",
+      "mainsGold": "While an AIJS can fast-track judicial appointments and improve lower-court efficiency, its design must respect linguistic diversity and High Court autonomy under Article 235."
+    },
+    {
+      "headline": "Retail Inflation Hits 6.2%, Rate Tightening Looms",
+      "tag": "GS-3 Indian Economy",
+      "gist": "Summaries flag retail inflation near 6.2%, pushing RBI rate-tightening back into focus. Crossing the 6% mark puts pressure on the Monetary Policy Committee (MPC) to prioritize price stability over growth-boosting rate cuts. (Verify exact MoSPI/RBI releases).",
+      "staticHook": "Flexible Inflation Targeting (4% ± 2% band), RBI Act 1934 (Section 45ZB – MPC), and CPI calculation.",
+      "mainsGold": "Breaching the RBI’s 6% upper inflation tolerance threshold erodes household purchasing power and narrows the policy window for pro-growth monetary easing."
+    },
+    {
+      "headline": "NHRC Links Climate & Pollution to Child Rights",
+      "tag": "GS-2 Rights • GS-3 Env",
+      "gist": "The NHRC is scrutinizing how toxic air, extreme weather, and climate displacement harm children's health and disrupt schooling — reframing environmental degradation directly as a human rights and education crisis.",
+      "staticHook": "NHRC (Protection of Human Rights Act, 1993) + Article 21 (Right to Clean Environment) & Article 21A (Right to Education).",
+      "mainsGold": "Viewing air pollution and climate shocks through a child-rights lens elevates environmental action from a policy preference to an urgent constitutional duty."
+    }
+  ],
+  "traps": [
+    {
+      "q": "The National Human Rights Commission (NHRC) is a Constitutional body established under Article 21 of the Indian Constitution.",
+      "isTrue": false,
+      "explain": "TRAP! NHRC is a statutory body created under the Protection of Human Rights Act, 1993 — not a Constitutional body."
+    },
+    {
+      "q": "Under Article 312, Parliament can create an All India Judicial Service (AIJS) only if the Rajya Sabha first passes a resolution supported by at least two-thirds of members present and voting.",
+      "isTrue": true,
+      "explain": "TRUE! Article 312 gives the Rajya Sabha exclusive power to initiate an All India Service with a 2/3rd present-and-voting special majority."
+    },
+    {
+      "q": "The official Consumer Price Index (CPI) retail inflation figure used by the RBI for policy targeting is compiled and released by the RBI itself.",
+      "isTrue": false,
+      "explain": "TRAP! Retail inflation (CPI-Combined) is compiled and released by the NSO under MoSPI, not by the RBI."
+    },
+    {
+      "q": "In a standard Free Trade Agreement (FTA), member countries eliminate tariffs among themselves AND adopt a common external tariff against all non-member countries.",
+      "isTrue": false,
+      "explain": "TRAP! Adopting a common external tariff makes it a Customs Union (like the EU), not an FTA. In an FTA, members keep separate external tariffs."
+    },
+    {
+      "q": "The 84th Constitutional Amendment Act, 2001 froze the allocation of Lok Sabha seats to states until the first census taken after the year 2026.",
+      "isTrue": true,
+      "explain": "TRUE! The 84th Amendment extended the freeze on seat reallocation until the first census post-2026."
+    }
+  ],
+  "linkUp": [
+    { "id": "1", "left": "Delimitation & State Ratification", "right": "Article 82 & Article 368(2)" },
+    { "id": "2", "left": "All India Judicial Service (AIJS)", "right": "Article 312 (42nd Amendment, 1976)" },
+    { "id": "3", "left": "Flexible Inflation Targeting (4% ± 2%)", "right": "Section 45ZB, RBI Act, 1934" },
+    { "id": "4", "left": "NHRC on Climate & Child Rights", "right": "Protection of Human Rights Act, 1993" }
+  ],
+  "boss": {
+    "title": "Boss Puzzle: Chrono-Order",
+    "instruction": "Arrange these 4 milestones linked to today's news from OLDEST (top) to NEWEST (bottom):",
+    "items": [
+      { "id": "A", "text": "Freezing Lok Sabha seats until after 2026 (84th Amendment)" },
+      { "id": "B", "text": "Statutory creation of the Monetary Policy Committee (MPC)" },
+      { "id": "C", "text": "Insertion of AIJS into Article 312 (42nd Amendment)" },
+      { "id": "D", "text": "Enactment of Protection of Human Rights Act (NHRC)" }
+    ],
+    "correctOrder": ["C", "D", "A", "B"],
+    "memoryTrick": "1976 gave AIJS → 1993 gave Rights (NHRC) → 2001 froze Seats → 2016 tamed Prices (MPC)."
+  }
+}
