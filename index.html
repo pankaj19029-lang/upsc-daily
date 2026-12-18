@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>UPSC Daily 7 — Read 5, Play 3</title>
+  <meta name="description" content="Master today's UPSC current affairs in 5 minutes with zero FOMO. Read 5 noise-free cards, play 3 Prelims trap games." />
+  <meta property="og:title" content="⚡ UPSC Daily 7 — 5-Min Current Affairs & Trap Games" />
+  <meta property="og:description" content="No 40-page PDFs. Read 5 crisp cards and beat today's 3 UPSC Prelims games!" />
+  <meta property="og:type" content="website" />
   <style>
     :root {
       --bg: #f1f5f9;
@@ -31,19 +35,8 @@
       min-height: 100vh;
       padding: 12px;
     }
-    .app {
-      width: 100%;
-      max-width: 440px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 4px 2px;
-    }
+    .app { width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 11px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 4px 2px; }
     .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 6px; }
     .brand span { color: var(--primary); }
     .header-actions { display: flex; align-items: center; gap: 8px; }
@@ -65,7 +58,7 @@
       height: 34px;
       border-radius: 50%;
       cursor: pointer;
-      font-size: 1rem;
+      font-size: 0.95rem;
       display: grid;
       place-items: center;
     }
@@ -78,20 +71,14 @@
       font-size: 0.82rem;
       line-height: 1.4;
     }
-    .radar strong { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
-    .progress-wrap {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-    }
-    .step-bar {
-      height: 6px;
-      background: #cbd5e1;
-      border-radius: 999px;
-      transition: background 0.25s;
-    }
+    .radar strong { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
+    .progress-wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .step-col { display: flex; flex-direction: column; gap: 4px; align-items: center; }
+    .step-bar { width: 100%; height: 6px; background: #cbd5e1; border-radius: 999px; transition: background 0.25s; }
     .step-bar.active { background: var(--primary); }
     .step-bar.done { background: var(--green); }
+    .step-lbl { font-size: 0.68rem; font-weight: 700; color: var(--muted); }
+    .step-lbl.active { color: var(--primary); }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -99,24 +86,11 @@
       padding: 20px;
       box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
     }
-    .tag-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-      gap: 8px;
-    }
-    .tag {
-      background: var(--primary-soft);
-      color: var(--primary);
-      font-size: 0.74rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
+    .tag-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; }
+    .tag { background: var(--primary-soft); color: var(--primary); font-size: 0.74rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
     .counter { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
-    h2 { font-size: 1.22rem; line-height: 1.3; margin-bottom: 10px; }
-    .gist { font-size: 0.95rem; line-height: 1.55; color: #334155; margin-bottom: 14px; }
+    h2 { font-size: 1.2rem; line-height: 1.3; margin-bottom: 10px; }
+    .gist { font-size: 0.94rem; line-height: 1.55; color: #334155; margin-bottom: 14px; }
     .box {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -126,15 +100,7 @@
       font-size: 0.86rem;
       line-height: 1.45;
     }
-    .box-label {
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-      margin-bottom: 3px;
-      display: block;
-    }
+    .box-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 3px; display: block; }
     .box.gold { background: #fefce8; border-color: #fef08a; }
     .btn-row { display: flex; gap: 10px; margin-top: 14px; }
     button.btn {
@@ -143,26 +109,32 @@
       border-radius: 12px;
       padding: 13px 14px;
       font-weight: 700;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       cursor: pointer;
-      transition: transform 0.1s, opacity 0.2s;
+      transition: transform 0.1s;
     }
     button.btn:active { transform: scale(0.98); }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-secondary { background: #e2e8f0; color: var(--text); }
     .btn-trap { background: var(--red-soft); color: #b91c1c; border: 1px solid #fecaca !important; }
     .btn-true { background: var(--green-soft); color: #047857; border: 1px solid #a7f3d0 !important; }
-    .feedback {
-      margin-top: 14px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      font-size: 0.88rem;
-      line-height: 1.45;
+    .text-link {
+      display: block;
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-top: 12px;
+      cursor: pointer;
+      text-align: center;
     }
+    .feedback { margin-top: 14px; padding: 12px 14px; border-radius: 12px; font-size: 0.88rem; line-height: 1.45; }
     .feedback.ok { background: var(--green-soft); color: #065f46; border: 1px solid #a7f3d0; }
     .feedback.bad { background: var(--red-soft); color: #991b1b; border: 1px solid #fecaca; }
 
-    /* Link-Up Grid */
+    /* Link-Up */
     .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
     .match-col { display: flex; flex-direction: column; gap: 8px; }
     .match-item {
@@ -203,16 +175,7 @@
     .chrono-item.ok { border-color: var(--green); background: var(--green-soft); }
     .chrono-item.bad { border-color: var(--red); background: var(--red-soft); }
     .arrows { display: flex; flex-direction: column; gap: 4px; }
-    .arrow-btn {
-      width: 28px;
-      height: 24px;
-      border: 1px solid var(--border);
-      background: #fff;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 0.75rem;
-      font-weight: 800;
-    }
+    .arrow-btn { width: 28px; height: 24px; border: 1px solid var(--border); background: #fff; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 800; }
     .arrow-btn:disabled { opacity: 0.3; cursor: default; }
 
     /* Score Screen */
@@ -223,40 +186,18 @@
       border-radius: 12px;
       padding: 12px;
       text-align: center;
-      font-size: 1.05rem;
-      line-height: 1.6;
+      font-size: 0.95rem;
+      line-height: 1.55;
       margin: 12px 0;
       white-space: pre-line;
+      word-break: break-word;
     }
 
     /* Modal */
-    .modal-backdrop {
-      position: fixed; inset: 0;
-      background: rgba(15, 23, 42, 0.55);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 50;
-    }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
     .modal-backdrop.open { display: flex; }
-    .modal {
-      background: #fff;
-      border-radius: var(--radius);
-      width: 100%;
-      max-width: 420px;
-      padding: 18px;
-    }
-    textarea {
-      width: 100%;
-      height: 160px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px;
-      font-family: monospace;
-      font-size: 0.78rem;
-      margin: 10px 0;
-    }
+    .modal { background: #fff; border-radius: var(--radius); width: 100%; max-width: 420px; padding: 18px; max-height: 90vh; overflow-y: auto; }
+    textarea { width: 100%; height: 140px; border: 1px solid var(--border); border-radius: 10px; padding: 10px; font-family: monospace; font-size: 0.76rem; margin: 10px 0; }
     .hint { font-size: 0.76rem; color: var(--muted); text-align: center; margin-top: 8px; }
   </style>
 </head>
@@ -266,124 +207,86 @@
       <div class="brand">⚡ UPSC <span>Daily 7</span></div>
       <div class="header-actions">
         <div class="pill" id="streakPill">🔥 0</div>
-        <button class="icon-btn" id="openAdminBtn" title="Load New Day JSON">⚙️</button>
+        <button class="icon-btn" id="openInfoBtn" title="About & Creator Tools">ℹ️</button>
       </div>
     </header>
 
-    <div class="radar" id="radarBox"></div>
+    <div class="radar" id="radarBox">Loading today's brief...</div>
+
     <div class="progress-wrap" id="progressBar">
-      <div class="step-bar"></div><div class="step-bar"></div><div class="step-bar"></div><div class="step-bar"></div>
+      <div class="step-col"><div class="step-bar"></div><span class="step-lbl">Read 5</span></div>
+      <div class="step-col"><div class="step-bar"></div><span class="step-lbl">Traps</span></div>
+      <div class="step-col"><div class="step-bar"></div><span class="step-lbl">Link-Up</span></div>
+      <div class="step-col"><div class="step-bar"></div><span class="step-lbl">Boss</span></div>
     </div>
 
-    <main id="stage"></main>
+    <main id="stage">
+      <div class="card"><p class="hint">Fetching today's UPSC brief...</p></div>
+    </main>
   </div>
 
-  <!-- Admin / Load Custom JSON Modal -->
-  <div class="modal-backdrop" id="adminModal">
+  <!-- Info + Creator Test Modal -->
+  <div class="modal-backdrop" id="infoModal">
     <div class="modal">
-      <h2 style="font-size:1.05rem;">Load New Day Brief (JSON)</h2>
-      <p style="font-size:0.82rem; color:#64748b; margin-top:4px;">
-        Paste the JSON generated from your AI Daily News-to-Game prompt below to update the app instantly.
+      <div class="tag-row" style="margin-bottom:8px;">
+        <h2 style="font-size:1.05rem; margin:0;">⚡ About UPSC Daily 7</h2>
+        <button class="icon-btn" id="closeModalBtn">✕</button>
+      </div>
+      <p style="font-size:0.86rem; color:#334155; line-height:1.5; margin-bottom:10px;">
+        No 40-page PDFs, no backlog guilt. Every morning, master the <strong>5 highest-yield UPSC news items</strong> and lock them in with <strong>3 Prelims mini-games</strong> in under 7 minutes.
       </p>
-      <textarea id="jsonInput" placeholder='{ "date": "...", "cards": [...] }'></textarea>
-      <div class="btn-row" style="margin-top:4px;">
-        <button class="btn btn-primary" id="saveJsonBtn">Load Brief</button>
-        <button class="btn btn-secondary" id="resetDemoBtn">Reset Demo</button>
-        <button class="btn btn-secondary" id="closeModalBtn" style="flex:0.5;">✕</button>
+      <div class="box" style="margin-bottom:12px;">
+        <span class="box-label">🔥 No-Guilt Streak</span>
+        Your streak counts every daily brief you complete—taking a break before a mock test won't reset your progress to zero.
+      </div>
+      <button class="text-link" id="toggleCreatorBtn" style="margin-top:4px;">Creator Tool: Test Local JSON ▾</button>
+      <div id="creatorBox" style="display:none; margin-top:10px; border-top:1px solid var(--border); padding-top:10px;">
+        <p style="font-size:0.78rem; color:var(--muted);">Preview a new day's JSON locally on your device before updating <code>data.json</code> on GitHub.</p>
+        <textarea id="jsonInput" placeholder='{ "date": "...", "cards": [...] }'></textarea>
+        <div class="btn-row" style="margin-top:4px;">
+          <button class="btn btn-primary" id="saveJsonBtn">Preview JSON</button>
+          <button class="btn btn-secondary" id="resetLiveBtn">Use Live Brief</button>
+        </div>
       </div>
     </div>
   </div>
 
 <script>
-const DEFAULT_DATA = {
+const FALLBACK_DATA = {
   date: "Dec 18, 2026",
-  examRadar: "All calm today — no official UPSC calendar, notification, or result updates in this brief. Focus on your targets.",
+  examRadar: "All calm today — no official UPSC calendar, notification, or result updates in this brief.",
   cards: [
     {
       headline: "India–EU Trade Pact Breakthrough",
       tag: "GS-2 IR • GS-3 Economy",
-      gist: "India and the European Union reportedly signed a Free Trade Agreement (FTA) in Brussels covering ~99.5% of Indian exports by value (pending formal approval), alongside near-final interim trade talks with the US.",
-      staticHook: "Stages of Economic Integration (PTA vs. FTA vs. Customs Union vs. Common Market) & Rules of Origin.",
-      mainsGold: "Diversifying mega-trade pacts reduces over-reliance on single export markets and shields domestic supply chains from unilateral tariff shocks. (Verify final ratification status before quoting)."
-    },
-    {
-      headline: "Delimitation & 50% Seat-Expansion Debate",
-      tag: "GS-2 Polity & Federalism",
-      gist: "Fresh debate around post-2026 delimitation centers on a reported 50% seat-expansion framework, seat-rounding formulas, and state-level ratification. The core tension is balancing population-based representation without penalizing states that stabilized population growth.",
-      staticHook: "Article 82 (Delimitation), 84th Constitutional Amendment Act (2001), and Article 368(2) (State Ratification).",
-      mainsGold: "Future delimitation must balance democratic equality ('one person, one vote') with cooperative federalism so demographic-performing states retain fair political voice."
-    },
-    {
-      headline: "All India Judicial Service (AIJS) Back in Focus",
-      tag: "GS-2 Judiciary",
-      gist: "Mounting judicial vacancies have revived calls for a centralized All India Judicial Service to recruit district judges. The friction lies between standardizing merit nationwide versus preserving state-level recruitment, local language fluency, and High Court oversight.",
-      staticHook: "Article 312 (All India Services & 42nd Amendment Act, 1976) vs. Articles 233–235 (Subordinate Judiciary & High Court control).",
-      mainsGold: "While an AIJS can fast-track judicial appointments and improve lower-court efficiency, its design must respect linguistic diversity and High Court autonomy under Article 235."
-    },
-    {
-      headline: "Retail Inflation Hits 6.2%, Rate Tightening Looms",
-      tag: "GS-3 Indian Economy",
-      gist: "Summaries flag retail inflation near 6.2%, pushing RBI rate-tightening back into focus. Crossing the 6% mark puts pressure on the Monetary Policy Committee (MPC) to prioritize price stability over growth-boosting rate cuts. (Verify exact MoSPI/RBI releases).",
-      staticHook: "Flexible Inflation Targeting (4% ± 2% band), RBI Act 1934 (Section 45ZB – MPC), and CPI calculation.",
-      mainsGold: "Breaching the RBI’s 6% upper inflation tolerance threshold erodes household purchasing power and narrows the policy window for pro-growth monetary easing."
-    },
-    {
-      headline: "NHRC Links Climate & Pollution to Child Rights",
-      tag: "GS-2 Rights • GS-3 Env",
-      gist: "The NHRC is scrutinizing how toxic air, extreme weather, and climate displacement harm children's health and disrupt schooling — reframing environmental degradation directly as a human rights and education crisis.",
-      staticHook: "NHRC (Protection of Human Rights Act, 1993) + Article 21 (Right to Clean Environment) & Article 21A (Right to Education).",
-      mainsGold: "Viewing air pollution and climate shocks through a child-rights lens elevates environmental action from a policy preference to an urgent constitutional duty."
+      gist: "India and the European Union reportedly signed an FTA covering ~99.5% of Indian exports by value (pending approval), alongside near-final interim trade talks with the US.",
+      staticHook: "Stages of Economic Integration (PTA vs. FTA vs. Customs Union) & Rules of Origin.",
+      mainsGold: "Diversifying mega-trade pacts cushions domestic exporters against unilateral tariff shocks."
     }
   ],
   traps: [
     {
-      q: "The National Human Rights Commission (NHRC) is a Constitutional body established under Article 21 of the Indian Constitution.",
+      q: "In a standard Free Trade Agreement (FTA), member countries automatically adopt a common external tariff against all non-member countries.",
       isTrue: false,
-      explain: "TRAP! NHRC is a statutory body created under the Protection of Human Rights Act, 1993 — not a Constitutional body."
-    },
-    {
-      q: "Under Article 312, Parliament can create an All India Judicial Service (AIJS) only if the Rajya Sabha first passes a resolution supported by at least two-thirds of members present and voting.",
-      isTrue: true,
-      explain: "TRUE! Article 312 gives the Rajya Sabha exclusive power to initiate an All India Service with a 2/3rd present-and-voting special majority."
-    },
-    {
-      q: "The official Consumer Price Index (CPI) retail inflation figure used by the RBI for policy targeting is compiled and released by the RBI itself.",
-      isTrue: false,
-      explain: "TRAP! Retail inflation (CPI-Combined) is compiled and released by the NSO under MoSPI, not by the RBI."
-    },
-    {
-      q: "In a standard Free Trade Agreement (FTA), member countries eliminate tariffs among themselves AND adopt a common external tariff against all non-member countries.",
-      isTrue: false,
-      explain: "TRAP! Adopting a common external tariff makes it a Customs Union (like the EU), not an FTA. In an FTA, members keep separate external tariffs."
-    },
-    {
-      q: "The 84th Constitutional Amendment Act, 2001 froze the allocation of Lok Sabha seats to states until the first census taken after the year 2026.",
-      isTrue: true,
-      explain: "TRUE! The 84th Amendment extended the freeze on seat reallocation until the first census post-2026."
+      explain: "TRAP! A common external tariff defines a Customs Union (like the EU), not an FTA."
     }
   ],
   linkUp: [
-    { id: "1", left: "Delimitation & State Ratification", right: "Article 82 & Article 368(2)" },
-    { id: "2", left: "All India Judicial Service (AIJS)", right: "Article 312 (42nd Amendment, 1976)" },
-    { id: "3", left: "Flexible Inflation Targeting (4% ± 2%)", right: "Section 45ZB, RBI Act, 1934" },
-    { id: "4", left: "NHRC on Climate & Child Rights", right: "Protection of Human Rights Act, 1993" }
+    { "id": "1", "left": "FTA vs Customs Union", "right": "Stages of Economic Integration" }
   ],
   boss: {
     title: "Boss Puzzle: Chrono-Order",
-    instruction: "Arrange these 4 milestones linked to today's news from OLDEST (top) to NEWEST (bottom):",
+    instruction: "Arrange OLDEST (top) to NEWEST (bottom):",
     items: [
-      { id: "A", text: "Freezing Lok Sabha seats until after 2026 (84th Amendment)" },
-      { id: "B", text: "Statutory creation of the Monetary Policy Committee (MPC)" },
-      { id: "C", text: "Insertion of AIJS into Article 312 (42nd Amendment)" },
-      { id: "D", text: "Enactment of Protection of Human Rights Act (NHRC)" }
+      { "id": "A", "text": "84th Amendment (Seat Freeze post-2026)" },
+      { "id": "B", "text": "42nd Amendment (AIJS in Art. 312)" }
     ],
-    correctOrder: ["C", "D", "A", "B"],
-    memoryTrick: "1976 gave AIJS → 1993 gave Rights (NHRC) → 2001 froze Seats → 2016 tamed Prices (MPC)."
+    correctOrder: ["B", "A"],
+    memoryTrick: "1976 (42nd) → 2001 (84th)."
   }
 };
 
-// State
-let DATA = loadSavedData();
+let DATA = FALLBACK_DATA;
 let step = 0; // 0: Read, 1: Traps, 2: LinkUp, 3: Boss, 4: Score
 let cardIdx = 0;
 let trapIdx = 0;
@@ -400,17 +303,8 @@ let bossCorrect = false;
 
 function esc(str) {
   const d = document.createElement("div");
-  d.textContent = str;
+  d.textContent = String(str ?? "");
   return d.innerHTML;
-}
-
-function loadSavedData() {
-  try {
-    const raw = localStorage.getItem("upsc_daily_custom_json");
-    return raw ? JSON.parse(raw) : JSON.parse(JSON.stringify(DEFAULT_DATA));
-  } catch {
-    return JSON.parse(JSON.stringify(DEFAULT_DATA));
-  }
 }
 
 function getStreak() {
@@ -440,14 +334,45 @@ function shuffle(arr) {
   return a;
 }
 
+async function boot() {
+  const overrideRaw = localStorage.getItem("upsc_daily_override_json");
+  if (overrideRaw) {
+    try {
+      DATA = JSON.parse(overrideRaw);
+      initGameStates();
+      render();
+      return;
+    } catch {
+      localStorage.removeItem("upsc_daily_override_json");
+    }
+  }
+  try {
+    const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
+    if (res.ok) {
+      const json = await res.json();
+      if (json.cards && json.traps && json.linkUp && json.boss) {
+        DATA = json;
+      }
+    }
+  } catch (e) {
+    // Fallback gracefully if data.json isn't uploaded yet
+  }
+  initGameStates();
+  render();
+}
+
 function renderHeader() {
   const s = getStreak();
+  const isLocalPreview = !!localStorage.getItem("upsc_daily_override_json");
   document.getElementById("streakPill").textContent = `🔥 ${s.count}`;
   document.getElementById("radarBox").innerHTML =
-    `<strong>📢 Exam Radar • ${esc(DATA.date)}</strong>${esc(DATA.examRadar)}`;
-  const bars = document.querySelectorAll(".step-bar");
-  bars.forEach((b, i) => {
-    b.className = "step-bar" + (i < step ? " done" : i === step ? " active" : "");
+    `<strong>📢 Exam Radar • ${esc(DATA.date)}${isLocalPreview ? " (Preview)" : ""}</strong>${esc(DATA.examRadar)}`;
+  const cols = document.querySelectorAll(".step-col");
+  cols.forEach((col, i) => {
+    const bar = col.querySelector(".step-bar");
+    const lbl = col.querySelector(".step-lbl");
+    bar.className = "step-bar" + (i < step ? " done" : i === step ? " active" : "");
+    lbl.className = "step-lbl" + (i === step ? " active" : "");
   });
 }
 
@@ -494,12 +419,14 @@ function render() {
           <button class="btn btn-secondary" id="prevCard" ${cardIdx === 0 ? "disabled style='opacity:0.4'" : ""}>← Prev</button>
           <button class="btn btn-primary" id="nextCard">${isLast ? "🎮 Play 3 Games →" : "Next Card →"}</button>
         </div>
-        <p class="hint">Tip: You can also swipe left/right on cards</p>
+        ${cardIdx === 0 ? `<button class="text-link" id="skipToGames">Already read today's news? Jump to Games →</button>` : `<p class="hint">Tip: Swipe left/right on cards</p>`}
       </div>`;
     document.getElementById("prevCard").onclick = () => { if (cardIdx > 0) { cardIdx--; render(); } };
     document.getElementById("nextCard").onclick = () => {
       if (!isLast) { cardIdx++; render(); } else { step = 1; render(); }
     };
+    const skipBtn = document.getElementById("skipToGames");
+    if (skipBtn) skipBtn.onclick = () => { step = 1; render(); };
     attachSwipe("swipeCard",
       () => { if (!isLast) { cardIdx++; render(); } else { step = 1; render(); } },
       () => { if (cardIdx > 0) { cardIdx--; render(); } }
@@ -517,7 +444,7 @@ function render() {
           <span class="tag">Game 1: Fact vs. UPSC Trap</span>
           <span class="counter">${trapIdx + 1} / ${DATA.traps.length}</span>
         </div>
-        <h2 style="font-size:1.1rem; line-height:1.45; margin-bottom:18px;">"${esc(t.q)}"</h2>
+        <h2 style="font-size:1.08rem; line-height:1.45; margin-bottom:18px;">"${esc(t.q)}"</h2>
         ${!trapAnswered ? `
           <div class="btn-row">
             <button class="btn btn-trap" id="btnTrap">❌ UPSC Trap</button>
@@ -583,9 +510,7 @@ function render() {
       const isMatched = matchedIds.has(item.id);
       btn.className = "match-item" + (isMatched ? " matched" : selectedLeft === item.id ? " selected" : "");
       btn.textContent = (isMatched ? "✓ " : "") + item.left;
-      if (!isMatched) {
-        btn.onclick = () => { selectedLeft = item.id; render(); };
-      }
+      if (!isMatched) btn.onclick = () => { selectedLeft = item.id; render(); };
       leftCol.appendChild(btn);
     });
 
@@ -617,7 +542,7 @@ function render() {
     return;
   }
 
-  // STEP 3: BOSS PUZZLE (CHRONO-ORDER)
+  // STEP 3: BOSS PUZZLE
   if (step === 3) {
     stage.innerHTML = `
       <div class="card">
@@ -645,10 +570,7 @@ function render() {
     const list = document.getElementById("chronoList");
     bossItems.forEach((item, idx) => {
       const row = document.createElement("div");
-      let statusCls = "";
-      if (bossChecked) {
-        statusCls = DATA.boss.correctOrder[idx] === item.id ? " ok" : " bad";
-      }
+      const statusCls = bossChecked ? (DATA.boss.correctOrder[idx] === item.id ? " ok" : " bad") : "";
       row.className = "chrono-item" + statusCls;
       row.innerHTML = `
         <span>${idx + 1}. ${esc(item.text)}</span>
@@ -693,33 +615,54 @@ function render() {
     const trapEmojis = trapResults.map(r => r ? "🟩" : "🟥").join("");
     const linkEmojis = linkLeft.map(x => wrongLinkIds.has(x.id) ? "🟨" : "🟩").join("");
     const bossEmoji = bossCorrect ? "🏆" : "🟥";
+    const appUrl = window.location.protocol.startsWith("http")
+      ? (window.location.origin + window.location.pathname)
+      : "";
 
-    const shareText = `UPSC Daily 7 (${DATA.date})\nScore: ${total}/${maxTotal} | Streak: 🔥 ${streak}\nTraps: ${trapEmojis}\nLinks: ${linkEmojis}\nBoss: ${bossEmoji}`;
+    const shareText =
+      `⚡ UPSC Daily 7 (${DATA.date})\n` +
+      `Score: ${total}/${maxTotal} | Streak: 🔥 ${streak}\n` +
+      `Traps: ${trapEmojis}\n` +
+      `Links: ${linkEmojis}\n` +
+      `Boss: ${bossEmoji}` +
+      (appUrl ? `\nPlay today's 5-min brief 👇\n${appUrl}` : "");
 
     stage.innerHTML = `
       <div class="card">
         <div class="tag-row">
           <span class="tag">Daily Brief Complete!</span>
-          <span class="counter">🔥 ${streak} Day Streak</span>
+          <span class="counter">🔥 ${streak} Brief${streak === 1 ? "" : "s"} Done</span>
         </div>
         <div class="score-big">${total} / ${maxTotal}</div>
-        <p style="text-align:center; font-size:0.88rem; color:var(--muted);">
-          Today's 5 high-yield news threads & static traps locked in.
+        <p style="text-align:center; font-size:0.86rem; color:var(--muted);">
+          Challenge your study group to beat your score today!
         </p>
         <div class="emoji-grid">${esc(shareText)}</div>
         <div class="btn-row">
-          <button class="btn btn-primary" id="copyScore">📋 Copy Score</button>
-          <button class="btn btn-secondary" id="replayBtn">🔄 Replay</button>
+          <button class="btn btn-primary" id="shareBtn">📤 Share Score</button>
+          <button class="btn btn-secondary" id="copyBtn">📋 Copy</button>
         </div>
+        <button class="text-link" id="replayBtn">🔄 Replay Today's Brief</button>
       </div>`;
 
-    document.getElementById("copyScore").onclick = async () => {
+    document.getElementById("copyBtn").onclick = async () => {
       try {
         await navigator.clipboard.writeText(shareText);
-        document.getElementById("copyScore").textContent = "✅ Copied!";
+        document.getElementById("copyBtn").textContent = "✅ Copied!";
       } catch {
         alert(shareText);
       }
+    };
+    document.getElementById("shareBtn").onclick = async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "UPSC Daily 7", text: shareText });
+          return;
+        } catch (e) {
+          if (e.name === "AbortError") return;
+        }
+      }
+      document.getElementById("copyBtn").click();
     };
     document.getElementById("replayBtn").onclick = () => {
       step = 0;
@@ -742,16 +685,20 @@ function attachSwipe(id, onLeft, onRight) {
 }
 
 // Modal controls
-const modal = document.getElementById("adminModal");
-document.getElementById("openAdminBtn").onclick = () => { modal.classList.add("open"); };
+const modal = document.getElementById("infoModal");
+document.getElementById("openInfoBtn").onclick = () => { modal.classList.add("open"); };
 document.getElementById("closeModalBtn").onclick = () => { modal.classList.remove("open"); };
+document.getElementById("toggleCreatorBtn").onclick = () => {
+  const box = document.getElementById("creatorBox");
+  box.style.display = box.style.display === "none" ? "block" : "none";
+};
 document.getElementById("saveJsonBtn").onclick = () => {
   try {
     const parsed = JSON.parse(document.getElementById("jsonInput").value);
     if (!parsed.cards || !parsed.traps || !parsed.linkUp || !parsed.boss) {
       throw new Error("Missing required keys (cards, traps, linkUp, boss).");
     }
-    localStorage.setItem("upsc_daily_custom_json", JSON.stringify(parsed));
+    localStorage.setItem("upsc_daily_override_json", JSON.stringify(parsed));
     DATA = parsed;
     step = 0;
     initGameStates();
@@ -761,17 +708,14 @@ document.getElementById("saveJsonBtn").onclick = () => {
     alert("Invalid JSON: " + e.message);
   }
 };
-document.getElementById("resetDemoBtn").onclick = () => {
-  localStorage.removeItem("upsc_daily_custom_json");
-  DATA = JSON.parse(JSON.stringify(DEFAULT_DATA));
-  step = 0;
-  initGameStates();
+document.getElementById("resetLiveBtn").onclick = () => {
+  localStorage.removeItem("upsc_daily_override_json");
   modal.classList.remove("open");
-  render();
+  step = 0;
+  boot();
 };
 
-initGameStates();
-render();
+boot();
 </script>
 </body>
 </html>
